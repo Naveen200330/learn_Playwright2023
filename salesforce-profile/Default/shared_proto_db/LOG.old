@@ -1,0 +1,4 @@
+2026/09/27-20:59:34.432 1354 Reusing MANIFEST X:\Naveen_Playwright\VSCode\Playwright\salesforce-profile\Default\shared_proto_db/MANIFEST-000001
+2026/09/27-20:59:34.454 1354 Recovering log #3
+2026/09/27-20:59:34.456 1354 (ignoring error) X:\Naveen_Playwright\VSCode\Playwright\salesforce-profile\Default\shared_proto_db/000003.log: dropping 239 bytes; Corruption: missing start of fragmented record(2)
+2026/09/27-20:59:34.460 1354 Reusing old log X:\Naveen_Playwright\VSCode\Playwright\salesforce-profile\Default\shared_proto_db/000003.log 

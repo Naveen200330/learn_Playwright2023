@@ -1,0 +1,6 @@
+2026/09/27-20:59:45.959 4d80 Reusing MANIFEST X:\Naveen_Playwright\VSCode\Playwright\salesforce-profile\Default\IndexedDB\https_orgfarm-fb3df6e668-dev-ed.develop.lightning.force.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/09/27-20:59:45.979 4d80 Recovering log #65
+2026/09/27-20:59:45.998 4d80 Reusing old log X:\Naveen_Playwright\VSCode\Playwright\salesforce-profile\Default\IndexedDB\https_orgfarm-fb3df6e668-dev-ed.develop.lightning.force.com_0.indexeddb.leveldb/000065.log 
+2026/09/27-21:00:20.522 4d80 Level-0 table #72: started
+2026/09/27-21:00:20.570 4d80 Level-0 table #72: 2380975 bytes OK
+2026/09/27-21:00:20.575 4d80 Delete type=0 #65

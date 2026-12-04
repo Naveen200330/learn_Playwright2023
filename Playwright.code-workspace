@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../POM_2026"
+		},
+		{
+			"path": "../MCP"
+		},
+		{
+			"path": "../OrangeHrm_Playwright_BDD_Framework"
+		}
+	],
+	"settings": {}
+}

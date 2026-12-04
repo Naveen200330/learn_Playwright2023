@@ -1,0 +1,30 @@
+2026/09/26-12:53:18.239 ccc Reusing MANIFEST X:\Naveen_Playwright\VSCode\Playwright\salesforce-profile\Default\IndexedDB\https_customer-power-9837.lightning.force.com_0.indexeddb.leveldb/MANIFEST-000121
+2026/09/26-12:53:18.265 ccc Recovering log #141
+2026/09/26-12:53:18.277 ccc Reusing old log X:\Naveen_Playwright\VSCode\Playwright\salesforce-profile\Default\IndexedDB\https_customer-power-9837.lightning.force.com_0.indexeddb.leveldb/000141.log 
+2026/09/26-12:53:24.501 56b0 Compacting 1@1 + 4@2 files
+2026/09/26-12:53:24.648 56b0 Generated table #144@1: 412 keys, 2915910 bytes
+2026/09/26-12:53:24.804 56b0 Generated table #145@1: 443 keys, 3151058 bytes
+2026/09/26-12:53:24.954 56b0 Generated table #146@1: 430 keys, 3144745 bytes
+2026/09/26-12:53:24.978 56b0 Generated table #147@1: 882 keys, 346400 bytes
+2026/09/26-12:53:24.979 56b0 Compacted 1@1 + 4@2 files => 9558113 bytes
+2026/09/26-12:53:24.991 56b0 compacted to: files[ 0 0 4 0 0 0 0 ]
+2026/09/26-12:53:24.993 56b0 Delete type=2 #137
+2026/09/26-12:53:24.994 56b0 Delete type=2 #138
+2026/09/26-12:53:24.995 56b0 Delete type=2 #139
+2026/09/26-12:53:24.995 56b0 Delete type=2 #140
+2026/09/26-12:53:24.996 56b0 Delete type=2 #142
+2026/09/26-12:53:35.239 56b0 Level-0 table #149: started
+2026/09/26-12:53:35.291 56b0 Level-0 table #149: 1936754 bytes OK
+2026/09/26-12:53:35.295 56b0 Delete type=0 #141
+2026/09/26-12:53:58.087 ccc Compacting 1@1 + 4@2 files
+2026/09/26-12:53:58.239 ccc Generated table #150@1: 432 keys, 2948484 bytes
+2026/09/26-12:53:58.395 ccc Generated table #151@1: 465 keys, 3153897 bytes
+2026/09/26-12:53:58.541 ccc Generated table #152@1: 426 keys, 3144632 bytes
+2026/09/26-12:53:58.567 ccc Generated table #153@1: 904 keys, 419651 bytes
+2026/09/26-12:53:58.567 ccc Compacted 1@1 + 4@2 files => 9666664 bytes
+2026/09/26-12:53:58.586 ccc compacted to: files[ 0 0 4 0 0 0 0 ]
+2026/09/26-12:53:58.591 ccc Delete type=2 #144
+2026/09/26-12:53:58.592 ccc Delete type=2 #145
+2026/09/26-12:53:58.593 ccc Delete type=2 #146
+2026/09/26-12:53:58.594 ccc Delete type=2 #147
+2026/09/26-12:53:58.595 ccc Delete type=2 #149

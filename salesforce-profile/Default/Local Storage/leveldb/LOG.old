@@ -1,0 +1,8 @@
+2026/09/27-20:59:32.861 543c Reusing MANIFEST X:\Naveen_Playwright\VSCode\Playwright\salesforce-profile\Default\Local Storage\leveldb/MANIFEST-000001
+2026/09/27-20:59:32.935 543c Recovering log #6
+2026/09/27-20:59:32.940 543c Level-0 table #8: started
+2026/09/27-20:59:32.968 543c Level-0 table #8: 14971 bytes OK
+2026/09/27-20:59:33.005 543c Recovering log #8
+2026/09/27-20:59:33.009 543c Reusing old log X:\Naveen_Playwright\VSCode\Playwright\salesforce-profile\Default\Local Storage\leveldb/000008.log 
+2026/09/27-20:59:33.018 543c Delete type=0 #6
+2026/09/27-20:59:33.018 543c Delete type=2 #9

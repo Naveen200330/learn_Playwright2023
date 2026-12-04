@@ -1,0 +1,11 @@
+2026/10/08-22:06:45.428 2b00 Reusing MANIFEST X:\Naveen_Playwright\VSCode\Playwright\salesforce-profile\Default\IndexedDB\https_orgfarm-fb3df6e668-dev-ed.develop.lightning.force.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/10/08-22:06:45.451 2b00 Recovering log #71
+2026/10/08-22:06:45.453 2b00 Reusing old log X:\Naveen_Playwright\VSCode\Playwright\salesforce-profile\Default\IndexedDB\https_orgfarm-fb3df6e668-dev-ed.develop.lightning.force.com_0.indexeddb.leveldb/000071.log 
+2026/10/08-22:06:51.801 4af0 Compacting 1@1 + 2@2 files
+2026/10/08-22:06:51.899 4af0 Generated table #74@1: 817 keys, 2788104 bytes
+2026/10/08-22:06:52.138 4af0 Generated table #75@1: 2088 keys, 2313542 bytes
+2026/10/08-22:06:52.138 4af0 Compacted 1@1 + 2@2 files => 5101646 bytes
+2026/10/08-22:06:52.139 4af0 compacted to: files[ 0 0 2 0 0 0 0 ]
+2026/10/08-22:06:52.141 4af0 Delete type=2 #68
+2026/10/08-22:06:52.141 4af0 Delete type=2 #69
+2026/10/08-22:06:52.142 4af0 Delete type=2 #72
